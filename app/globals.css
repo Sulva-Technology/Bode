@@ -1,26 +1,450 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* ------------------------------------------------------------------------
+   Design tokens
+   ------------------------------------------------------------------------ */
+
+@theme {
+  --breakpoint-sm: 24.375rem; /* 390 */
+  --breakpoint-md: 48rem; /* 768 */
+  --breakpoint-lg: 64rem; /* 1024 */
+  --breakpoint-xl: 90rem; /* 1440 */
+  --breakpoint-2xl: 120rem; /* 1920 */
+
+  --color-*: initial;
+  --font-*: initial;
+  --text-*: initial;
+  --radius-*: initial;
+
+  --text-display-xl: clamp(3.5rem, 11vw, 11rem);
+  --text-display-xl--line-height: 0.9;
+  --text-display-xl--letter-spacing: -0.02em;
+  --text-display-l: clamp(2.75rem, 7vw, 6.5rem);
+  --text-display-l--line-height: 0.95;
+  --text-display-l--letter-spacing: -0.015em;
+  --text-h2: clamp(2rem, 4.5vw, 4rem);
+  --text-h2--line-height: 1;
+  --text-h2--letter-spacing: -0.01em;
+  --text-h3: clamp(1.5rem, 2.4vw, 2.25rem);
+  --text-h3--line-height: 1.1;
+  --text-lead: clamp(1.125rem, 1.5vw, 1.4rem);
+  --text-lead--line-height: 1.5;
+  --text-body: 1.0625rem;
+  --text-body--line-height: 1.65;
+  --text-small: 0.875rem;
+  --text-small--line-height: 1.5;
+  --text-label: 0.75rem;
+  --text-label--line-height: 1.2;
+
+  --radius-pill: 999px;
+
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-inout: cubic-bezier(0.65, 0, 0.35, 1);
+
+  --tracking-label: 0.12em;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-bg: var(--bg);
+  --color-bg-raised: var(--bg-raised);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-fg: var(--accent-fg);
+  --color-scrim: var(--scrim);
+  --color-on-image: var(--on-image);
+  --color-on-image-muted: var(--on-image-muted);
+
+  --font-display: var(--font-instrument-serif), "Iowan Old Style", Georgia, serif;
+  --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, "SFMono-Regular", Menlo, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
+/* ------------------------------------------------------------------------
+   Theme presets. Fixed palettes, never switched by OS dark mode.
+   ------------------------------------------------------------------------ */
+
+:root,
+:root[data-theme="ink-bone"] {
+  --bg: #efeae0;
+  --bg-raised: #e6e0d3;
+  --fg: #141312;
+  --muted: #6f6a62;
+  --line: rgba(20, 19, 18, 0.14);
+  --accent: #5e1a1d;
+  --accent-fg: #efeae0;
+  --scrim: rgba(10, 9, 8, 0.55);
+  color-scheme: light;
+}
+
+:root[data-theme="midnight-brass"] {
+  --bg: #0d0f12;
+  --bg-raised: #15181d;
+  --fg: #ece7dd;
+  --muted: #8c8a85;
+  --line: rgba(236, 231, 221, 0.14);
+  --accent: #b8925a;
+  --accent-fg: #0d0f12;
+  --scrim: rgba(0, 0, 0, 0.6);
+  color-scheme: dark;
+}
+
+:root[data-theme="forest-linen"] {
+  --bg: #f4f1ea;
+  --bg-raised: #eae5da;
+  --fg: #10241c;
+  --muted: #56635b;
+  --line: rgba(16, 36, 28, 0.14);
+  --accent: #1f5a43;
+  --accent-fg: #f4f1ea;
+  --scrim: rgba(8, 20, 15, 0.55);
+  color-scheme: light;
+}
+
+/* Text placed over photography under a scrim is always light, in every preset. */
+:root {
+  --on-image: #f4f1ea;
+  --on-image-muted: rgba(244, 241, 234, 0.78);
+  --header-h: 4rem;
+  --page-pad: 1rem;
+  /* Left edge of the 1600px content column, for full-bleed rails that align with it. */
+  --edge: max(var(--page-pad), calc((100vw - 1600px) / 2 + var(--page-pad)));
+}
+
+@media (min-width: 48rem) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --page-pad: 2rem;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@media (min-width: 64rem) {
+  :root {
+    --header-h: 5rem;
+    --page-pad: 3rem;
+  }
+}
+
+/* ------------------------------------------------------------------------
+   Base
+   ------------------------------------------------------------------------ */
+
+@layer base {
+  html {
+    background-color: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-sans);
+    overflow-x: clip;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--fg);
+    overflow-wrap: break-word;
+    font-size: var(--text-body);
+    line-height: var(--text-body--line-height);
+    overflow-x: clip;
+    min-height: 100svh;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+    font-weight: 400;
+  }
+
+  p,
+  li,
+  blockquote,
+  dd {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background-color: var(--accent);
+    color: var(--accent-fg);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  /* Inverted surfaces (menu overlay) use a light ring so focus stays visible. */
+  [data-surface="inverted"] :focus-visible {
+    outline-color: var(--bg);
+  }
+
+  [data-surface="image"] :focus-visible {
+    outline-color: var(--on-image);
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  img,
+  svg,
+  video {
+    display: block;
+  }
+
+  [hidden] {
+    display: none !important;
+  }
+}
+
+/* Lenis */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: clip;
+}
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+
+html.scroll-locked,
+html.scroll-locked body {
+  overflow: hidden;
+}
+
+/* ------------------------------------------------------------------------
+   Utilities
+   ------------------------------------------------------------------------ */
+
+@utility container-site {
+  width: 100%;
+  max-width: 1600px;
+  margin-inline: auto;
+  padding-inline: 1rem;
+  @media (min-width: 48rem) {
+    padding-inline: 2rem;
+  }
+  @media (min-width: 64rem) {
+    padding-inline: 3rem;
+  }
+}
+
+@utility grid-site {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: 1rem;
+  @media (min-width: 48rem) {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    column-gap: 1.5rem;
+  }
+  @media (min-width: 64rem) {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: 2rem;
+  }
+}
+
+@utility label-mono {
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  line-height: var(--text-label--line-height);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+@utility measure {
+  max-width: 68ch;
+}
+
+@utility text-outline {
+  color: transparent;
+  -webkit-text-stroke: 1px var(--line);
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility rail-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: var(--fg) var(--line);
+}
+
+/* ------------------------------------------------------------------------
+   Motion: initial states only exist when JavaScript has loaded (.js on <html>)
+   and the visitor allows motion. Without JS every element is in its final state.
+   While the first-visit preloader covers the screen the page paints in its final
+   state underneath (so the largest paint happens immediately); JavaScript sets the
+   start states before the curtain lifts.
+   ------------------------------------------------------------------------ */
+
+@media (prefers-reduced-motion: no-preference) {
+  .js:not(.is-preloading) [data-reveal="text"] {
+    visibility: hidden;
+  }
+  .js:not(.is-preloading) [data-reveal="image"] {
+    clip-path: inset(100% 0 0 0);
+  }
+  .js:not(.is-preloading) [data-reveal="line"] {
+    transform: translateY(115%);
+  }
+  .js:not(.is-preloading) [data-reveal="fade"] {
+    opacity: 0;
+    transform: translateY(1.5rem);
+  }
+  .js:not(.is-preloading) [data-reveal="stagger"] > * {
+    opacity: 0;
+    transform: translateY(1.5rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.2s !important;
+    transition-property: opacity !important;
+  }
+}
+
+/* Marquee: CSS-driven so it costs no JavaScript. */
+@keyframes marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.marquee-track {
+  animation: marquee var(--marquee-duration, 40s) linear infinite;
+  will-change: transform;
+}
+
+.marquee[data-pause-on-hover="true"]:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+    transform: none;
+  }
+}
+
+/* Preloader is server-rendered but only shown when the head script opts in. */
+.preloader {
+  display: none;
+}
+html.is-preloading .preloader {
+  display: flex;
+}
+
+/* Header tone: light over a dark hero image while it is still transparent. */
+.site-header {
+  color: var(--fg);
+}
+html:has([data-hero][data-header="light"]) .site-header[data-solid="false"] {
+  color: var(--on-image);
+  --accent: var(--on-image);
+}
+@media (max-width: 63.99rem) {
+  html:has([data-hero][data-header="light-mobile"]) .site-header[data-solid="false"] {
+    color: var(--on-image);
+    --accent: var(--on-image);
+  }
+}
+
+/* Names in display type shrink to fit long real names (25+ characters) without overflow.
+   --chars is the longest line's character count, set inline by the component. */
+.fit-wordmark {
+  font-size: min(var(--text-display-xl), calc((100vw - 2 * var(--page-pad)) / (var(--chars-split) * 0.46)));
+  height: 1.58em;
+}
+@media (min-width: 48rem) {
+  .fit-wordmark {
+    font-size: min(var(--text-display-xl), calc((100vw - 2 * var(--page-pad)) / (var(--chars) * 0.46)));
+    height: 0.68em;
+  }
+}
+.fit-name {
+  font-size: min(var(--text-display-xl), calc((100vw - 2 * var(--page-pad)) / (var(--chars) * 0.5)));
+}
+@media (min-width: 64rem) {
+  .fit-name {
+    font-size: min(var(--text-display-xl), calc((100vw - 2 * var(--page-pad)) * 0.58 / (var(--chars) * 0.5)));
+  }
+}
+
+/* Work grid: the second column starts 15vh lower for an editorial rhythm. */
+@media (min-width: 64rem) {
+  .project-grid > li:nth-child(even of :not([hidden])) {
+    margin-top: 15vh;
+  }
+}
+
+/* Film grain: a static SVG noise tile. */
+.grain {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 220px 220px;
+  opacity: 0.05;
+}
+
+/* Placeholder highlighting (development only) */
+mark[data-ph] {
+  background: transparent;
+  color: inherit;
+  outline: 1px dashed var(--accent);
+  outline-offset: 2px;
+}
+[data-ph-el] {
+  outline: 1px dashed var(--accent);
+  outline-offset: 4px;
+}
+
+/* Accordion height animation */
+.accordion-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.6s var(--ease-expo);
+}
+.accordion-panel[data-open="true"] {
+  grid-template-rows: 1fr;
+}
+.accordion-panel > div {
+  overflow: hidden;
+}
+
+@keyframes loading {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(300%);
+  }
 }
