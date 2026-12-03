@@ -1,21 +1,22 @@
 import type { Project, WorkContent } from "./types";
 
 export const work: WorkContent = {
-  intro: "{{WORK_INTRO: 40 to 60 words, first person, the kind of work you take on and the standard you hold}}",
+  intro:
+    "I take on transformation work that has to survive contact with reality: digital roadmaps for public bodies, delivery and change programmes for organisations, and operations that need to run better. Through Sardeep Consulting I bring strategy, delivery and measurement together, because a plan only counts once it works.",
   services: [
     {
       title: "Digital Transformation",
-      body: "{{PILLAR_1_DESCRIPTION: one sentence on the outcome a client gets}}",
+      body: "A clear, costed roadmap from digital ambition to working systems, with the security and governance to keep them running.",
       items: ["Digital transformation", "Digital innovation", "Emerging technology", "Cybersecurity"],
     },
     {
       title: "Delivery & Change",
-      body: "{{PILLAR_2_DESCRIPTION: one sentence on the outcome a client gets}}",
+      body: "Programmes delivered on time and on budget, with teams who understand the change and are ready to run it.",
       items: ["Project management", "Change management"],
     },
     {
       title: "Operations & Supply Chain",
-      body: "{{PILLAR_3_DESCRIPTION: one sentence on the outcome a client gets}}",
+      body: "Leaner operations and supply chains that cut waste, lower cost and improve the service people receive.",
       items: [
         "Supply chain and operations management",
         "Procurement and brokerage",

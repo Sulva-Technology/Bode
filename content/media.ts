@@ -18,10 +18,10 @@ export interface MediaAsset {
 }
 
 export const media = {
-  heroPortrait: { src: "/placeholders/heroPortrait.svg", width: 1600, height: 2000, ratio: "4:5", minSize: "1600×2000", usedOn: "Home hero, OG image" },
-  aboutPortrait: { src: "/placeholders/aboutPortrait.svg", width: 1500, height: 2000, ratio: "3:4", minSize: "1500×2000", usedOn: "About hero" },
+  heroPortrait: { src: "/images/hero-portrait.jpg", width: 1310, height: 1638, ratio: "4:5", minSize: "1600×2000", usedOn: "Home hero, OG image" },
+  aboutPortrait: { src: "/images/about-portrait.jpg", width: 1228, height: 1638, ratio: "3:4", minSize: "1500×2000", usedOn: "About hero" },
 
-  statementPill1: { src: "/placeholders/statementPill1.svg", width: 600, height: 400, ratio: "3:2", minSize: "600×400", usedOn: "Home statement" },
+  statementPill1: { src: "/images/statement-1.jpg", width: 215, height: 143, ratio: "3:2", minSize: "600×400", usedOn: "Home statement" },
   statementPill2: { src: "/placeholders/statementPill2.svg", width: 600, height: 400, ratio: "3:2", minSize: "600×400", usedOn: "Home statement" },
   statementPill3: { src: "/placeholders/statementPill3.svg", width: 600, height: 400, ratio: "3:2", minSize: "600×400", usedOn: "Home statement" },
 
@@ -86,8 +86,8 @@ export const media = {
   closingSceneDesktop: { src: "/placeholders/closingSceneDesktop.svg", width: 2400, height: 1029, ratio: "21:9", minSize: "2400×1029", usedOn: "Closing scene (desktop)" },
   closingSceneMobile: { src: "/placeholders/closingSceneMobile.svg", width: 1200, height: 1500, ratio: "4:5", minSize: "1200×1500", usedOn: "Closing scene (mobile)" },
 
-  menuHome: { src: "/placeholders/menuHome.svg", width: 1000, height: 1250, ratio: "4:5", minSize: "1000×1250", usedOn: "Menu preview, Home" },
-  menuAbout: { src: "/placeholders/menuAbout.svg", width: 1000, height: 1250, ratio: "4:5", minSize: "1000×1250", usedOn: "Menu preview, About" },
+  menuHome: { src: "/images/menu-home.jpg", width: 1000, height: 1250, ratio: "4:5", minSize: "1000×1250", usedOn: "Menu preview, Home" },
+  menuAbout: { src: "/images/menu-about.jpg", width: 1000, height: 1250, ratio: "4:5", minSize: "1000×1250", usedOn: "Menu preview, About" },
   menuWork: { src: "/placeholders/menuWork.svg", width: 1000, height: 1250, ratio: "4:5", minSize: "1000×1250", usedOn: "Menu preview, Work" },
   menuVision: { src: "/placeholders/menuVision.svg", width: 1000, height: 1250, ratio: "4:5", minSize: "1000×1250", usedOn: "Menu preview, Vision" },
   menuImpact: { src: "/placeholders/menuImpact.svg", width: 1000, height: 1250, ratio: "4:5", minSize: "1000×1250", usedOn: "Menu preview, Impact" },
@@ -95,8 +95,8 @@ export const media = {
   menuJournal: { src: "/placeholders/menuJournal.svg", width: 1000, height: 1250, ratio: "4:5", minSize: "1000×1250", usedOn: "Menu preview, Journal" },
   menuContact: { src: "/placeholders/menuContact.svg", width: 1000, height: 1250, ratio: "4:5", minSize: "1000×1250", usedOn: "Menu preview, Contact" },
 
-  pressHeadshot01: { src: "/placeholders/pressHeadshot01.svg", width: 2000, height: 2500, ratio: "4:5", minSize: "2000×2500", usedOn: "Press kit" },
-  pressHeadshot02: { src: "/placeholders/pressHeadshot02.svg", width: 2000, height: 2500, ratio: "4:5", minSize: "2000×2500", usedOn: "Press kit" },
+  pressHeadshot01: { src: "/images/press-headshot-01.jpg", width: 1310, height: 1638, ratio: "4:5", minSize: "2000×2500", usedOn: "Press kit" },
+  pressHeadshot02: { src: "/images/press-headshot-02.jpg", width: 1310, height: 1638, ratio: "4:5", minSize: "2000×2500", usedOn: "Press kit" },
   pressHeadshot03: { src: "/placeholders/pressHeadshot03.svg", width: 2000, height: 2500, ratio: "4:5", minSize: "2000×2500", usedOn: "Press kit" },
 
   post1Cover: { src: "/placeholders/post1Cover.svg", width: 2400, height: 1350, ratio: "16:9", minSize: "2400×1350", usedOn: "Journal post 1, OG" },

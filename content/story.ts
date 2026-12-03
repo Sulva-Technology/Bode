@@ -2,65 +2,78 @@ import type { Story } from "./types";
 
 export const story: Story = {
   introStatement:
-    "{{INTRO_STATEMENT_OPENING: about 15 words, first person, what you saw that others missed}} [img:1] {{INTRO_STATEMENT_MIDDLE: about 15 words, what you decided to build}} [img:2] {{INTRO_STATEMENT_CLOSE: about 15 words, who it is for today}} [img:3]",
+    "I spent over a decade between Sub-Saharan Africa and the United States learning how institutions really run. [img:1] Now I help governments, corporations and social enterprises turn digital ambition into systems people use, [img:2] and I give the rest of my time to young Nigerians. [img:3]",
   statementImages: [
-    { key: "statementPill1", alt: "{{STATEMENT_PILL_1_ALT: what the first inline photo shows}}" },
+    { key: "statementPill1", alt: "Olabode Olanusi in a white shirt, arms crossed" },
     { key: "statementPill2", alt: "{{STATEMENT_PILL_2_ALT: what the second inline photo shows}}" },
     { key: "statementPill3", alt: "{{STATEMENT_PILL_3_ALT: what the third inline photo shows}}" },
   ],
-  aboutHeadline: "{{ABOUT_HEADLINE: max 8 words}}",
-  aboutLead: "{{ABOUT_LEAD: 40 to 60 words, first person, the story in one breath}}",
+  aboutHeadline: "From humanitarian operations to digital transformation.",
+  aboutLead:
+    "My path runs from psychology at Obafemi Awolowo University, through humanitarian operations with the International Organization for Migration, to operations management in the United States and back home to build Sardeep Consulting. Every step taught me the same lesson: systems only work when people do.",
   aboutPortrait: {
     key: "aboutPortrait",
-    alt: "Olabode Olanusi, Digital Transformation Strategist at SarDeep Consulting Limited",
+    alt: "Olabode Olanusi, Digital Transformation Strategist at Sardeep Consulting Limited",
   },
   chapters: [
     {
       numeral: "I",
-      title: "{{CHAPTER_1_TITLE: max 5 words, the origin}}",
+      title: "Learning how people think",
       body: [
-        "{{CHAPTER_1_BODY_P1: 60 to 90 words, first person, where you grew up and the first thing you ever built or sold}}",
-        "{{CHAPTER_1_BODY_P2: 60 to 90 words, the people and places that shaped how you work}}",
+        "I started with psychology at Obafemi Awolowo University. It is an unusual first step for someone who now works on digital systems, but it is the one I lean on most. Strategies succeed or fail on how people respond to them: whether they trust a new process, whether they have the skills to use it, whether anyone explained why it matters.",
+        "Psychology gave me a habit I still keep. Before I ask what a system should do, I ask who has to live with it, what they fear about the change and what would make their work easier. That question sits underneath every engagement I take on today. It is also why I think of leadership as service: the job is to make other people's work possible.",
       ],
       image: { key: "chapter1", alt: "{{CHAPTER_1_IMAGE_ALT: describe the photo from the early years}}" },
     },
     {
       numeral: "II",
-      title: "{{CHAPTER_2_TITLE: max 5 words, the turning point}}",
+      title: "Operations in the humanitarian sector",
       body: [
-        "{{CHAPTER_2_BODY_P1: 60 to 90 words, the moment the direction changed and what forced it}}",
-        "{{CHAPTER_2_BODY_P2: 60 to 90 words, what you risked and what you learned}}",
+        "My career began at the International Organization for Migration. I joined as an intern, moved into operations and then into monitoring and evaluation, and worked on multimillion-dollar projects where the stakes were people's lives, not quarterly targets. Those years still shape how I run every project.",
+        "The humanitarian sector taught me discipline. A plan means nothing until it is delivered, and delivery means nothing unless you can measure it. I learned to track what actually changed, report it honestly and adjust. It also showed me how intergovernmental organisations make decisions, and how much depends on clear data, coordination and patience. When I write today about policies that look strong on paper but lack monitoring and evaluation, I am writing from that experience.",
       ],
       image: { key: "chapter2", alt: "{{CHAPTER_2_IMAGE_ALT: describe the photo from the turning point}}" },
     },
     {
       numeral: "III",
-      title: "{{CHAPTER_3_TITLE: max 5 words, building the company}}",
+      title: "Arkansas, Walmart and Elizbod",
       body: [
-        "{{CHAPTER_3_BODY_P1: 60 to 90 words, how the company started and the first real customer}}",
-        "{{CHAPTER_3_BODY_P2: 60 to 90 words, the hard years and the standard you refused to drop}}",
+        "In 2016 I received the HMI/MMA Honor Scholarship from the Material Handling Education Foundation, and I completed a Master of Science in Operations Management at the University of Arkansas with a 3.80 GPA. In the United States I worked to improve operational efficiency at Walmart Inc., where operations run at a scale few organisations match.",
+        "I brought that experience home as Chief Operating Officer of Elizbod Global Resources Limited, leading improvements in operations and service delivery. Then I moved into digital transformation, advising as a consultant with Pillarworld Securitas, and earned a Master of Management in Digital Business from Wits Business School. Each role sharpened the same skill: finding where a process loses time, money or trust, and fixing it.",
       ],
       image: { key: "chapter3", alt: "{{CHAPTER_3_IMAGE_ALT: describe the photo of the company being built}}" },
     },
     {
       numeral: "IV",
-      title: "{{CHAPTER_4_TITLE: max 5 words, today}}",
+      title: "Building Sardeep Consulting",
       body: [
-        "{{CHAPTER_4_BODY_P1: 60 to 90 words, where the work stands today with real numbers}}",
-        "{{CHAPTER_4_BODY_P2: 60 to 90 words, what you are building next and why it matters}}",
+        "I founded Sardeep Consulting Limited to bring all of it together: a multidisciplinary firm that helps governments, corporations and social enterprises with strategy, digital and technology, governance and policy, talent, ESG and research. Our principle is simple. Trust fuels transformation. I have spent more than a decade across Sub-Saharan Africa and the United States learning what makes institutions change, and Sardeep is where that learning works for clients.",
+        "I am a Project Management Professional, a PMI Agile Certified Practitioner and a Fellow of the Association for Project Management and of the Institute of Management Consultants. I write on Nigeria's digital economy, and I serve on the board of trustees of the Drug Free Project, speaking to students about choosing a drug-free future.",
       ],
       image: { key: "chapter4", alt: "{{CHAPTER_4_IMAGE_ALT: describe a recent photo at work}}" },
     },
   ],
   pullQuotes: [
-    "{{PULL_QUOTE_1: max 20 words, in your own words}}",
-    "{{PULL_QUOTE_2: max 20 words, in your own words}}",
+    "Digital transformation is not solely about technological investment.",
+    "You do not need drugs to belong.",
   ],
   principles: [
-    { title: "{{PRINCIPLE_1_TITLE: max 5 words}}", body: "{{PRINCIPLE_1_BODY: 1 to 2 sentences}}" },
-    { title: "{{PRINCIPLE_2_TITLE: max 5 words}}", body: "{{PRINCIPLE_2_BODY: 1 to 2 sentences}}" },
-    { title: "{{PRINCIPLE_3_TITLE: max 5 words}}", body: "{{PRINCIPLE_3_BODY: 1 to 2 sentences}}" },
-    { title: "{{PRINCIPLE_4_TITLE: max 5 words}}", body: "{{PRINCIPLE_4_BODY: 1 to 2 sentences}}" },
+    {
+      title: "Even the best deserves better",
+      body: "Good is a starting point, not a finish line. I keep asking what the next, better version of a system looks like.",
+    },
+    {
+      title: "Trust fuels transformation",
+      body: "Change only sticks when people trust the process. I work in the open and report progress honestly, including when it is slow.",
+    },
+    {
+      title: "People before platforms",
+      body: "Technology changes nothing until people can use it, so skills and change management come first, not last.",
+    },
+    {
+      title: "Paper is not progress",
+      body: "A strategy on paper is a promise. I measure success by working systems and by results people can see.",
+    },
   ],
   milestones: [
     {

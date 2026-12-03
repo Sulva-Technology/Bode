@@ -2,10 +2,10 @@ import type { Proof } from "./types";
 
 export const proof: Proof = {
   stats: [
-    { value: "{{STAT_1_VALUE: a number}}", suffix: "+", label: "{{STAT_1_LABEL: e.g. Years building}}" },
-    { value: "{{STAT_2_VALUE: a number}}", label: "{{STAT_2_LABEL}}" },
-    { value: "{{STAT_3_VALUE: a number}}", suffix: "+", label: "{{STAT_3_LABEL}}" },
-    { value: "{{STAT_4_VALUE: a number}}", label: "{{STAT_4_LABEL}}" },
+    { value: 10, suffix: "+", label: "Years of international experience" },
+    { value: 2, label: "Continents worked across: Africa and North America" },
+    { value: 3, label: "National newspapers carrying my bylines" },
+    { value: 2, label: "Professional fellowships: APM and IMC" },
   ],
   logos: [
     { name: "{{LOGO_1_NAME}}", image: { key: "logo01", alt: "{{LOGO_1_NAME}}" }, url: "{{LOGO_1_URL}}" },
@@ -46,48 +46,35 @@ export const proof: Proof = {
       permissionConfirmed: false,
     },
   ],
-  impactLead: "{{IMPACT_LEAD: 40 to 60 words, first person, how you lead and give back beyond the company}}",
+  impactLead:
+    "The work I am proudest of is not billed. I serve on the board of the Drug Free Project, taking prevention into schools and communities, and I write in national newspapers so that the case for better public systems is argued in the open, where citizens can hold it to account.",
   boardRoles: [
-    { organisation: "{{BOARD_1_ORGANISATION}}", role: "{{BOARD_1_ROLE}}", years: "{{BOARD_1_YEARS: e.g. 2021 to present}}" },
-    { organisation: "{{BOARD_2_ORGANISATION}}", role: "{{BOARD_2_ROLE}}", years: "{{BOARD_2_YEARS}}" },
-    { organisation: "{{BOARD_3_ORGANISATION}}", role: "{{BOARD_3_ROLE}}", years: "{{BOARD_3_YEARS}}" },
+    { organisation: "Drug Free Project", role: "Member, Board of Trustees", years: "2025 to present" },
+    {
+      organisation: "Drug Free Project",
+      role: "Deputy Chief Impact Officer and Head of Digital Transformation",
+      years: "2025 to present",
+    },
   ],
   talks: [
     {
-      event: "{{TALK_1_EVENT}}",
-      title: "{{TALK_1_TITLE}}",
-      date: "{{TALK_1_DATE: ISO date}}",
-      city: "{{TALK_1_CITY}}",
-      url: "{{TALK_1_URL}}",
-      image: { key: "talk01", alt: "Olabode Olanusi speaking at {{TALK_1_EVENT}}" },
-    },
-    {
-      event: "{{TALK_2_EVENT}}",
-      title: "{{TALK_2_TITLE}}",
-      date: "{{TALK_2_DATE: ISO date}}",
-      city: "{{TALK_2_CITY}}",
-      url: "{{TALK_2_URL}}",
-      image: { key: "talk02", alt: "Olabode Olanusi speaking at {{TALK_2_EVENT}}" },
-    },
-    {
-      event: "{{TALK_3_EVENT}}",
-      title: "{{TALK_3_TITLE}}",
-      date: "{{TALK_3_DATE: ISO date}}",
-      city: "{{TALK_3_CITY}}",
-      url: "{{TALK_3_URL}}",
+      event: "Drug Free Project school outreach, Kabusa Community Secondary School",
+      title: "Choosing a Drug-Free Future",
+      date: "2026-05-07",
+      city: "Abuja",
+      url: "https://www.flashinfong.com/drug-free-project-leads-major-abuja-school-outreach-urges-youth-to-reject-substance-abuse/",
     },
   ],
-  awards: [{ name: "HMI/MMA Honor Scholarship", issuer: "Material Handling Education Foundation", year: 2016 }],
+  awards: [
+    { name: "HMI/MMA Honor Scholarship", issuer: "Material Handling Education Foundation", year: 2016 },
+    { name: "Fellowship", issuer: "Association for Project Management (APM)" },
+    { name: "Fellowship", issuer: "Institute of Management Consultants (IMC)" },
+  ],
   community: [
     {
-      initiative: "{{COMMUNITY_1_INITIATIVE}}",
-      body: "{{COMMUNITY_1_BODY: one paragraph, 50 to 80 words, what it does and the numbers so far}}",
-      image: { key: "community01", alt: "{{COMMUNITY_1_IMAGE_ALT}}" },
-    },
-    {
-      initiative: "{{COMMUNITY_2_INITIATIVE}}",
-      body: "{{COMMUNITY_2_BODY: one paragraph, 50 to 80 words, what it does and the numbers so far}}",
-      image: { key: "community02", alt: "{{COMMUNITY_2_IMAGE_ALT}}" },
+      initiative: "Drug Free Project",
+      body: "The Drug Free Project works to prevent drug and substance abuse among young Nigerians through school outreach, community sensitisation and advocacy. As a trustee and its head of digital transformation, I help it reach more students, measure what changes and carry one message into every classroom: you do not need drugs to belong.",
+      image: { key: "community01", alt: "{{COMMUNITY_1_IMAGE_ALT: describe the outreach photo}}" },
     },
   ],
 };

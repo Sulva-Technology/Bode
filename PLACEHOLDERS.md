@@ -10,18 +10,18 @@ Every client-specific value lives in `/content`. Unknown values are written as `
 
 | Source | Done | Received | Missing |
 |---|---|---|---|
-| 1 Name, title, company | 5 | 6 | 5 |
-| 2 Story | 1 | 6 | 11 |
-| 3 Photos | 0 | 0 | 76 image keys |
+| 1 Name, title, company | 5 | 13 | 0 |
+| 2 Story | 1 | 21 | 2 |
+| 3 Photos | 0 | 7 | 69 image keys |
 | 4 Logo | 0 | 0 | 2 |
-| 5 Work and projects | 2 | 1 | 7 |
+| 5 Work and projects | 2 | 6 | 3 |
 | 6 Reviews | 0 | 0 | 1 |
-| 7 Email, WhatsApp, socials | 6 | 1 | 4 |
+| 7 Email, WhatsApp, socials | 6 | 6 | 0 |
 | 8 Domain | 0 | 0 | 2 |
-| Agency | 0 | 3 | 11 |
-| Legal | 1 | 0 | 3 |
+| Agency | 0 | 13 | 1 |
+| Legal | 1 | 1 | 2 |
 
-Placeholder occurrences in source files right now: **311** (from `npm run launch-check`).
+Placeholder occurrences in source files right now: **202** (from `npm run launch-check`), down from 311 after the public web research of 3 December 2026. Sources are listed in the Research notes of `CLIENT_CONTENT.md`; every researched or drafted answer is marked [confirm] there.
 
 ## Identity
 
@@ -32,30 +32,30 @@ Placeholder occurrences in source files right now: **311** (from `npm run launch
 | CLIENT_LAST_NAME | Olanusi | Hero line 2 | 1 | Received |
 | CLIENT_KNOWN_AS | Bode | Credits, JSON-LD `alternateName` | 1 | Done |
 | CLIENT_TITLE | Digital Transformation Strategist | Hero, footer, credits, titles | 1 | Received |
-| COMPANY_NAME | SarDeep Consulting Limited | Hero, About, Work, JSON-LD | 1 | Done |
-| COMPANY_URL | Company website | Work, footer | 1 | Missing |
-| COMPANY_ONE_LINER | What SarDeep does, max 15 words | Work, Press | 1 | Missing |
+| COMPANY_NAME | Sardeep Consulting Limited | Hero, About, Work, JSON-LD | 1 | Done |
+| COMPANY_URL | https://sardeep.com | Work, footer | 1 | Received |
+| COMPANY_ONE_LINER | From sardeep.com | Work, Press | 1 | Received |
 | INDUSTRY | Professional services, digital transformation and operations consulting | Metadata, copy | 1 | Done |
-| CITY | Base city | Hero bar, contact, JSON-LD | 1 | Missing |
+| CITY | Abuja (inferred) | Hero bar, contact, JSON-LD | 1 | Received |
 | COUNTRY | Nigeria | Hero bar, contact, JSON-LD | 1 | Done |
 | TIMEZONE | Africa/Lagos | Menu clock, open/closed status | 7 | Done |
-| ROLES | Strategist, Consultant, Writer, Operations Leader | Hero marquee | 1 | Received |
+| ROLES | Founder, Strategist, Consultant, Writer, Operations Leader | Hero marquee | 1 | Received |
 | POSITIONING_LINE | "I help institutions turn digital ambition into systems that work." | Hero, OG image | 2 + Agency | Received |
-| SIGNATURE_PHRASE | Sign-off, max 6 words | Footer, 404 | Agency | Missing |
-| CLOSING_CTA_HEADLINE | Max 8 words | Closing scene on every page | Agency | Missing |
-| CREDITS | Background, Expertise, Certifications received; Off the clock, Fuelled by missing | About credits, Press quick facts | 1 + 2 | Received (partial) |
-| VENTURES | SarDeep (role, one-liner, URL missing); Elizbod (COO, one-liner) | Work, footer | 1 | Received (partial) |
+| SIGNATURE_PHRASE | "Even the best deserves better." | Footer, 404 | Agency | Received |
+| CLOSING_CTA_HEADLINE | "Bring me the problem. We'll build the system." | Closing scene on every page | Agency | Received |
+| CREDITS | All received except Off the clock | About credits, Press quick facts | 1 + 2 | Received (partial) |
+| VENTURES | Sardeep (Founder & CEO); Elizbod (COO) | Work, footer | 1 | Received |
 
 ## Story (2)
 
 | Key | Description | Status |
 |---|---|---|
-| INTRO_STATEMENT | 35 to 50 words with 3 `[img:N]` insertion points | Missing |
-| ABOUT_HEADLINE | Max 8 words | Missing |
-| ABOUT_LEAD | 40 to 60 words | Missing |
-| CHAPTER_1 to CHAPTER_4 | Title + body (120 to 180 words each) | Missing |
-| PULL_QUOTES | 2 quotes, max 20 words each | Missing |
-| PRINCIPLES | 3 to 5: title + 1 to 2 sentences | Missing |
+| INTRO_STATEMENT | 35 to 50 words with 3 `[img:N]` insertion points | Received |
+| ABOUT_HEADLINE | Max 8 words | Received |
+| ABOUT_LEAD | 40 to 60 words | Received |
+| CHAPTER_1 to CHAPTER_4 | Title + body (120 to 180 words each) | Received |
+| PULL_QUOTES | 2 quotes, max 20 words each | Received |
+| PRINCIPLES | 4 applied | Received |
 | MILESTONES | 8 rows applied; years 1, 2, 4, 5, 7 missing | Received |
 | HOBBIES | 2 to 4: name, one line, image | Missing |
 
@@ -66,19 +66,19 @@ Placeholder occurrences in source files right now: **311** (from `npm run launch
 | VISION_STATEMENT | Applied | Received |
 | MISSION_STATEMENT | Applied | Received |
 | PROBLEM_STATEMENT | Applied | Received |
-| PROBLEM_FIGURE | Optional supporting number + source | Missing |
-| COMMITMENTS | 3: title + one sentence | Missing |
+| PROBLEM_FIGURE | About 20%, ICT share of GDP (his Peoples Gazette op-ed) | Received |
+| COMMITMENTS | 3: title + one sentence | Received |
 | HORIZON | 3 goals with target years | Missing |
-| AUDIENCE_STATEMENT | 25 to 40 words | Missing |
-| GUIDING_QUOTE + SOURCE | Optional | Missing |
+| AUDIENCE_STATEMENT | 25 to 40 words | Received |
+| GUIDING_QUOTE + SOURCE | From his Peoples Gazette op-ed | Received |
 
 ## Work (5)
 
 | Key | Description | Status |
 |---|---|---|
-| WORK_INTRO | 40 to 60 words | Missing |
+| WORK_INTRO | 40 to 60 words | Received |
 | SERVICES | Three pillars and their items applied | Done |
-| PILLAR_1 to 3 DESCRIPTION | One sentence each | Missing (Agency) |
+| PILLAR_1 to 3 DESCRIPTION | One sentence each | Received (Agency) |
 | INVESTMENT_ADVISORY_LABEL | Needs SEC registration answer | Missing |
 | CATEGORIES | 2 to 5 project categories | Missing |
 | PROJECTS (3 seeded) | Every field per project | Missing |
@@ -87,15 +87,15 @@ Placeholder occurrences in source files right now: **311** (from `npm run launch
 
 | Key | Description | Status |
 |---|---|---|
-| STATS | 3 to 4 headline numbers | Missing |
+| STATS | 10+ years, 2 continents, 3 newspapers, 2 fellowships | Received |
 | TESTIMONIALS (3 seeded) | With written permission | Missing |
 | LOGOS (6 seeded) | Clients or partners with permission | Missing (source 4) |
 | PRESS_ITEMS | Peoples Gazette, BusinessDay, Blueprint | Done |
-| TALKS (3 seeded) | Event, title, date, city, link, photo | Missing |
-| AWARDS | HMI/MMA Honor Scholarship, 2016 | Received |
-| BOARDS_ROLES (3 seeded) | Organisation, role, years | Missing |
-| COMMUNITY (2 seeded) | Initiative, paragraph, photo | Missing |
-| IMPACT_LEAD | 40 to 60 words | Missing (Agency) |
+| TALKS | Drug Free Project school talk, Abuja, May 2026 | Received |
+| AWARDS | HMI/MMA Honor Scholarship 2016; APM and IMC fellowships (no year shown) | Received |
+| BOARDS_ROLES | Drug Free Project: trustee; Deputy Chief Impact Officer | Received |
+| COMMUNITY | Drug Free Project (photo still a placeholder) | Received |
+| IMPACT_LEAD | 40 to 60 words | Received (Agency) |
 
 ## Contact (7)
 
@@ -106,21 +106,21 @@ Placeholder occurrences in source files right now: **311** (from `npm run launch
 | WHATSAPP_INTL | 2348054582781 | Done |
 | WHATSAPP_PREFILL | "Hello Bode, I found you through your website and I'd like to talk about " | Done |
 | OFFICE_ADDRESS / MAPS_URL | None: shows "Consulting virtually" | Done |
-| OFFICE_HOURS | Seeded Mon to Fri; confirm real hours | Missing |
-| SOCIALS | LinkedIn applied; others hidden | Received |
+| OFFICE_HOURS | Mon to Fri 09:00 to 18:00 (sardeep.com) | Received |
+| SOCIALS | LinkedIn and X applied; others hidden | Received |
 | ENQUIRY_TYPES | Four applied, plus "Something else" | Done |
-| FAQS (5 seeded) | Question + answer | Missing |
-| RESPONSE_TIME | e.g. "within 24 hours" | Missing |
-| CONTACT_HEADLINE / CONTACT_LEAD | Max 8 words / 25 to 40 words | Missing (Agency) |
+| FAQS | 5 drafted | Received (Agency) |
+| RESPONSE_TIME | "within one working day" | Received |
+| CONTACT_HEADLINE / CONTACT_LEAD | Max 8 words / 25 to 40 words | Received (Agency) |
 
 ## Press kit (2 + Agency)
 
 | Key | Description | Status |
 |---|---|---|
-| BIO_SHORT | Applied (48 words) | Received |
-| BIO_LONG | Applied (167 words) | Received |
-| HEADSHOTS_ZIP | `/public/press/headshots.zip` is a placeholder archive | Missing |
-| MEDIA_CONTACT | Name + email | Missing |
+| BIO_SHORT | Rewritten from sardeep.com | Received |
+| BIO_LONG | Rewritten from sardeep.com and the Drug Free Project | Received |
+| HEADSHOTS_ZIP | 2 of 3 headshots real; zip rebuilt by `npm run placeholders` | Received (partial) |
+| MEDIA_CONTACT | Olabode Olanusi, bode@elizbod.com | Received |
 
 ## Site and brand (4, 8)
 
@@ -145,14 +145,14 @@ Placeholder occurrences in source files right now: **311** (from `npm run launch
 
 | Key | Description | Status |
 |---|---|---|
-| LEGAL_NAME | Data controller | Missing |
+| LEGAL_NAME | Sardeep Consulting Limited | Received |
 | DATA_PROTECTION_LAW | Nigeria Data Protection Act 2023 | Done |
 | PRIVACY_CONTACT_EMAIL | | Missing |
 | PRIVACY_EFFECTIVE_DATE | Launch date | Missing |
 
 ## Photo shot list (3)
 
-Drop files into `/public/images/` and change one line in `content/media.ts` per photo (see README). All 76 keys below are placeholders today.
+Drop files into `/public/images/` and change one line in `content/media.ts` per photo (see README). Real photos are in place for heroPortrait, aboutPortrait, statementPill1, menuHome, menuAbout, pressHeadshot01 and pressHeadshot02 (the portraits come from the founder photo on sardeep.com, 1310×1638, below the 1600×2000 minimum: ask for the original). The other 69 keys are placeholders.
 
 | Key | Ratio | Min size | Used on |
 |---|---|---|---|

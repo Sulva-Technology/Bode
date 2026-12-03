@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="2500" viewBox="0 0 2000 2500" role="img" aria-label="Placeholder: PRESS HEADSHOT 01, 4:5 / MIN 2000×2500">
-<defs><pattern id="hatch" width="71" height="71" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="71" stroke="#56635B" stroke-opacity="0.16" stroke-width="1" vector-effect="non-scaling-stroke"/></pattern></defs>
-<rect width="2000" height="2500" fill="#EAE5DA"/>
-<rect width="2000" height="2500" fill="url(#hatch)"/>
-<rect x="40" y="40" width="1920" height="2420" fill="none" stroke="#56635B" stroke-opacity="0.7" stroke-width="1" vector-effect="non-scaling-stroke"/>
-<rect x="252" y="1032" width="1496" height="436" fill="#EAE5DA" fill-opacity="0.92"/>
-<text x="1000" y="1141" text-anchor="middle" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="68" letter-spacing="8.2" fill="#56635B">PRESS HEADSHOT 01</text><text x="1000" y="1250" text-anchor="middle" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="53" letter-spacing="8.2" fill="#56635B">4:5 / MIN 2000×2500</text><text x="1000" y="1359" text-anchor="middle" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="53" letter-spacing="8.2" fill="#56635B">PLACEHOLDER</text>
-</svg>

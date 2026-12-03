@@ -22,8 +22,8 @@ export const press: PressKit = {
     },
   ],
   headshots: [
-    { key: "pressHeadshot01", alt: "Olabode Olanusi, headshot one" },
-    { key: "pressHeadshot02", alt: "Olabode Olanusi, headshot two" },
+    { key: "pressHeadshot01", alt: "Olabode Olanusi smiling, in a dark suit and white shirt" },
+    { key: "pressHeadshot02", alt: "Olabode Olanusi, black-and-white headshot in a dark suit and white shirt" },
     { key: "pressHeadshot03", alt: "Olabode Olanusi, headshot three" },
   ],
   headshotsZip: "/press/headshots.zip",

@@ -109,8 +109,8 @@ export function Laurels({ awards }: { awards: Award[] }) {
         <li key={i} data-award="" className="relative mx-auto aspect-square w-full max-w-[22rem]">
           <Laurel />
           <div className="absolute inset-[18%] flex flex-col items-center justify-center text-center">
-            <p className="label-mono text-muted">{String(award.year)}</p>
-            <h3 className="mt-3 font-display text-h3">{award.name}</h3>
+            {award.year !== undefined ? <p className="label-mono text-muted">{String(award.year)}</p> : null}
+            <h3 className={cn(award.year !== undefined && "mt-3", "font-display text-h3")}>{award.name}</h3>
             <p className="mt-3 text-small text-muted">{award.issuer}</p>
           </div>
         </li>

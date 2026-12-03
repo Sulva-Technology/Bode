@@ -60,9 +60,12 @@ Notes:
 - **GSAP is loaded lazily** through a small `useMotion` hook in `lib/gsap.ts` instead of `@gsap/react`'s `useGSAP`. It gives the same guarantees (a GSAP context scoped to a ref, automatic revert on unmount) but keeps GSAP and its plugins out of the first-load bundle (about 50 KB gzip per route). `@gsap/react` is therefore not installed.
 - **Preloader and LCP.** While the first-visit preloader covers the screen, the page paints in its final state underneath so the largest paint is immediate; JavaScript sets the animation start states before the curtain lifts. On a first visit the curtain itself is the hero portrait's reveal.
 - **Client content** came from `CLIENT_CONTENT.md`. Answers marked `[confirm]` are applied but `launch-check` fails until each marker is removed.
-- **Office hours** are seeded as Monday to Friday, 9am to 5pm (4pm Friday), Lagos time, because the content sheet leaves them blank. Replace them in `content/contact.ts`.
-- **Photos.** The client sent a ~1000px circular-crop headshot and a 215×168 photo; both are below the shot-list minimums, so every image key stays on a labelled placeholder until full-resolution originals arrive.
-- **Public email** `bode@elizbod.com` is on a company domain (it passes the webmail check). If the site centres on SarDeep or on Bode personally, an address on the new site's domain is better.
+- **Office hours** follow the hours published on sardeep.com: Monday to Friday, 9am to 6pm, Lagos time.
+- **Web research (3 December 2026).** Story, vision, impact, contact and press copy was drafted from public sources (sardeep.com, its team page, the Drug Free Project, Flash Info NG and his op-eds). LinkedIn was not used. City "Abuja" is inferred from where his organisations are based, and the talk date of 7 May 2026 is inferred from the report. All are marked [confirm].
+- **Company spelling** follows his own website: "Sardeep Consulting Limited".
+- **Photos.** The hero, about, menu and press portraits use the 1310×1638 founder photo from sardeep.com (colour, plus a black-and-white treatment for About and the second press headshot). It is below the 1600×2000 minimum but sharp at the sizes shown; swap in the original when it arrives. The client's small arms-crossed photo (215×143) fills the first inline statement photo. Every other key stays on a labelled placeholder.
+- **Awards without a year.** `Award.year` is optional so fellowships can sit in the laurels without an invented date.
+- **Public email** `bode@elizbod.com` is on a company domain (it passes the webmail check). If the site centres on Sardeep or on Bode personally, an address on the new site's domain is better.
 - **WhatsApp prefill** uses "Bode", as supplied.
 - **Talk images.** Two of the three seeded talks have images, so both the thumbnail-follows-cursor state and the no-image state can be judged.
 

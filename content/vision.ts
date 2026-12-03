@@ -8,25 +8,36 @@ export const vision: Vision = {
   problemStatement:
     "Nigeria's digital economy is growing fast, but much of that growth stalls inside institutions: policies that never become working systems, infrastructure that skips rural communities, and teams without the skills to run what gets built. I work in that gap. I help public bodies, intergovernmental organisations and businesses turn digital ambition into measurable results, from strategy and roadmap through change management to delivery.",
   problemFigure: {
-    value: "{{PROBLEM_FIGURE_VALUE}}",
-    suffix: "",
-    label: "{{PROBLEM_FIGURE_LABEL: what the number measures}}",
-    source: "{{PROBLEM_FIGURE_SOURCE: where the number comes from}}",
+    value: 20,
+    prefix: "About ",
+    suffix: "%",
+    label: "ICT's share of Nigeria's GDP in the second quarter of 2024",
+    source: "Cited in my Peoples Gazette op-ed, May 2025",
   },
   commitments: [
-    { title: "{{COMMITMENT_1_TITLE: max 4 words}}", body: "{{COMMITMENT_1_BODY: one sentence}}" },
-    { title: "{{COMMITMENT_2_TITLE: max 4 words}}", body: "{{COMMITMENT_2_BODY: one sentence}}" },
-    { title: "{{COMMITMENT_3_TITLE: max 4 words}}", body: "{{COMMITMENT_3_BODY: one sentence}}" },
+    {
+      title: "Results you can measure",
+      body: "Every roadmap I deliver carries its own monitoring and evaluation, so progress is proven rather than assumed.",
+    },
+    {
+      title: "Every community counts",
+      body: "I design for the rural town as well as the city, because inclusion is the point of digital transformation.",
+    },
+    {
+      title: "Skills that stay",
+      body: "I build the capability of the teams who will run the system long after the engagement ends.",
+    },
   ],
   horizon: [
     { year: "{{HORIZON_1_YEAR}}", goal: "{{HORIZON_1_GOAL: one sentence}}" },
     { year: "{{HORIZON_2_YEAR}}", goal: "{{HORIZON_2_GOAL: one sentence}}" },
     { year: "{{HORIZON_3_YEAR}}", goal: "{{HORIZON_3_GOAL: one sentence}}" },
   ],
-  audienceStatement: "{{AUDIENCE_STATEMENT: 25 to 40 words, who you build for}}",
+  audienceStatement:
+    "I build for public bodies, intergovernmental organisations and businesses that want digital ambition to become working systems, and for the citizens who depend on those systems every day.",
   guidingQuote: {
-    text: "{{GUIDING_QUOTE: scripture, a mentor or your own words}}",
-    source: "{{GUIDING_QUOTE_SOURCE}}",
+    text: "The time for Nigeria's leaders to undertake decisive action is now.",
+    source: "Olabode Olanusi, Peoples Gazette, May 2025",
   },
   heroImage: { key: "visionHero", alt: "{{VISION_HERO_ALT: describe the wide photo behind the vision statement}}" },
 };

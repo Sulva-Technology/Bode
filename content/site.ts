@@ -9,11 +9,11 @@ export const site: SiteConfig = {
   brandAccent: undefined,
   logoSvg: undefined,
   metaDescription:
-    "Olabode Olanusi is a digital transformation strategist and founder of SarDeep Consulting, helping Nigerian institutions turn digital ambition into results.",
+    "Olabode Olanusi is a digital transformation strategist and founder of Sardeep Consulting, helping Nigerian institutions turn digital ambition into results.",
   ogTagline: "Digital ambition, turned into systems that work.",
-  signaturePhrase: "{{SIGNATURE_PHRASE: max 6 words}}",
-  closingCtaHeadline: "{{CLOSING_CTA_HEADLINE: max 8 words}}",
-  responseTime: "{{RESPONSE_TIME}}",
+  signaturePhrase: "Even the best deserves better.",
+  closingCtaHeadline: "Bring me the problem. We'll build the system.",
+  responseTime: "within one working day",
   agencyName: "Sulva Technology",
   agencyCreditUrl: "{{AGENCY_CREDIT_URL}}",
   closingScene: {

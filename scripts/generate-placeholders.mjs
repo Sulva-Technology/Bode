@@ -5,6 +5,7 @@
  *
  * Usage: npm run placeholders
  */
+import { existsSync } from "node:fs";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -150,21 +151,24 @@ const pressDir = join(root, "public", "press");
 await mkdir(pressDir, { recursive: true });
 const zipPath = join(pressDir, "headshots.zip");
 const headshotKeys = Object.keys(media).filter((key) => key.startsWith("pressHeadshot"));
-const allPlaceholders = headshotKeys.every((key) => media[key].src.startsWith("/placeholders/"));
-if (allPlaceholders) {
-  const files = [
-    {
-      name: "PLACEHOLDER.txt",
-      data: Buffer.from(
-        "Placeholder archive. Replace public/press/headshots.zip with a zip of the real high-resolution headshots (min 2000x2500).\n",
-      ),
-    },
-  ];
-  for (const key of headshotKeys) {
-    files.push({ name: `${key}.svg`, data: await readFile(join(root, "public", media[key].src)) });
-  }
-  await writeFile(zipPath, zip(files));
+const pendingHeadshots = headshotKeys.filter((key) => media[key].src.startsWith("/placeholders/"));
+// Rebuild the archive from whatever headshots exist; a PLACEHOLDER note marks it unfinished
+// (launch-check fails while it is there). Once every headshot is real, supply the final zip.
+const files = [];
+if (pendingHeadshots.length) {
+  files.push({
+    name: "PLACEHOLDER.txt",
+    data: Buffer.from(
+      `Unfinished archive: ${pendingHeadshots.join(", ")} still use placeholders. Replace public/press/headshots.zip with the final high-resolution headshots (min 2000x2500).\n`,
+    ),
+  });
 }
+for (const key of headshotKeys) {
+  const src = media[key].src;
+  files.push({ name: `${key}${src.slice(src.lastIndexOf("."))}`, data: await readFile(join(root, "public", src)) });
+}
+const rebuildZip = pendingHeadshots.length > 0 || !existsSync(zipPath);
+if (rebuildZip) await writeFile(zipPath, zip(files));
 
 console.log(`Placeholders: wrote ${written} SVGs to public/placeholders (preset: ${site.themePreset}).`);
-if (allPlaceholders) console.log("Placeholders: wrote public/press/headshots.zip (placeholder archive).");
+if (rebuildZip) console.log(`Placeholders: wrote public/press/headshots.zip (${headshotKeys.length - pendingHeadshots.length} of ${headshotKeys.length} headshots real).`);

@@ -17,7 +17,8 @@ Also specific to this client:
 - Ask whether he is SEC-registered before publishing "Investment advisory" (`INVESTMENT_ADVISORY_LABEL`).
 - Ask whether he still holds the Elizbod COO role, and whether "Samuel" belongs in his public name.
 - Ask for full-resolution originals of his photos: the circular-crop headshot he sent is about 1000px and the second photo is 215×168, both below the shot-list minimums.
-- Replace the seeded Monday-to-Friday office hours with his real hours.
+- Office hours now follow sardeep.com (Monday to Friday, 09:00 to 18:00). Confirm with him.
+- Public web research (3 December 2026) filled most story, vision, impact, contact and press copy; every item is marked [confirm] in `CLIENT_CONTENT.md` with its source. Read them to him before launch. Still needed from him: projects and their numbers, testimonials with written permission, client logos, hobbies, future goals (horizon), journal posts (or permission to republish his op-eds), the domain, the SEC answer for investment advisory, and full-resolution photos.
 
 ## Launch-check output (today)
 
@@ -28,23 +29,19 @@ Also specific to this client:
 Launch check: Olabode Olanusi
 ------------------------------------------------------------------------
 FAIL  No {{PLACEHOLDERS}} left in /content, /app or /components
-      - 311 placeholder(s) remain. Fill them in using PLACEHOLDERS.md.
-      - content/contact.ts: 12 placeholder(s), e.g. {{FAQ_1_QUESTION}}
+      - 202 placeholder(s) remain. Fill them in using PLACEHOLDERS.md.
       - content/journal.ts: 36 placeholder(s), e.g. {{POST_1_TITLE: max 10 words}}
-      - content/legal.ts: 3 placeholder(s), e.g. {{LEGAL_NAME: the data controller, a person or company}}
-      - content/person.ts: 10 placeholder(s), e.g. {{COMPANY_URL}}
-      - content/projects.ts: 89 placeholder(s), e.g. {{WORK_INTRO: 40 to 60 words, first person, the kind of work
-      - content/proof.ts: 74 placeholder(s), e.g. {{STAT_1_VALUE: a number}}
-      - content/site.ts: 6 placeholder(s), e.g. {{DOMAIN}}
-      - content/story.ts: 60 placeholder(s), e.g. {{INTRO_STATEMENT_OPENING: about 15 words, first person, wha
-      - content/vision.ts: 19 placeholder(s), e.g. {{PROBLEM_FIGURE_VALUE}}
+      - content/legal.ts: 2 placeholder(s), e.g. {{PRIVACY_CONTACT_EMAIL}}
+      - content/person.ts: 1 placeholder(s), e.g. {{CREDIT_OFF_THE_CLOCK}}
+      - content/projects.ts: 85 placeholder(s), e.g. {{INVESTMENT_ADVISORY_LABEL: confirm SEC registration, else 
+      - content/proof.ts: 34 placeholder(s), e.g. {{LOGO_1_NAME}}
+      - content/site.ts: 3 placeholder(s), e.g. {{DOMAIN}}
+      - content/story.ts: 32 placeholder(s), e.g. {{STATEMENT_PILL_2_ALT: what the second inline photo shows}}
+      - content/vision.ts: 7 placeholder(s), e.g. {{HORIZON_1_YEAR}}
       - components/dev/PlaceholderHighlighter.tsx: 1 placeholder(s), e.g. {{PLACEHOLDER}}
       - components/motion/ScrubStatement.tsx: 1 placeholder(s), e.g. {{PLACEHOLDER: with guidance}}
 FAIL  Every image is a real photo
-      - 76 image(s) need real photos (see the shot list in PLACEHOLDERS.md).
-      - media.heroPortrait still points to /placeholders/
-      - media.aboutPortrait still points to /placeholders/
-      - media.statementPill1 still points to /placeholders/
+      - 69 image(s) need real photos (see the shot list in PLACEHOLDERS.md).
       - media.statementPill2 still points to /placeholders/
       - media.statementPill3 still points to /placeholders/
       - media.chapter1 still points to /placeholders/
@@ -53,7 +50,10 @@ FAIL  Every image is a real photo
       - media.chapter4 still points to /placeholders/
       - media.candid01 still points to /placeholders/
       - media.candid02 still points to /placeholders/
-      - ...and 65 more
+      - media.candid03 still points to /placeholders/
+      - media.candid04 still points to /placeholders/
+      - media.candid05 still points to /placeholders/
+      - ...and 58 more
 PASS  Public email is on the client's own domain
 FAIL  Ongoing projects have a status update from the last 12 months
       - project-two: statusUpdated is "{{PROJECT_2_STATUS_UPDATED: ISO date, within the last 12 months}}". Stale status reads as a stalled project. Update it or mark it completed.
@@ -71,19 +71,19 @@ FAIL  site.canonicalHost matches NEXT_PUBLIC_SITE_URL
       - NEXT_PUBLIC_SITE_URL is missing or invalid, so the canonical host cannot be compared.
 PASS  Supplied logo is in use
 FAIL  Every pre-filled answer is confirmed by the client
-      - 31 answer(s) still marked [confirm]. Read each to the client, then delete the marker.
-      - CLIENT_CONTENT.md line 43: - **CLIENT_FULL_NAME** (exactly as it should appear on the site) [1]: Olabode Olanusi [con
-      - CLIENT_CONTENT.md line 45: - **CLIENT_FIRST_NAME** [1]: Olabode [confirm]
-      - CLIENT_CONTENT.md line 46: - **CLIENT_LAST_NAME** [1]: Olanusi [confirm]
-      - CLIENT_CONTENT.md line 48: - **CLIENT_TITLE** (for example Founder and Principal Consultant) [1]: Digital Transformat
-      - CLIENT_CONTENT.md line 58: - ROLE_1: Strategist [confirm]
-      - CLIENT_CONTENT.md line 59: - ROLE_2: Consultant [confirm]
-      - CLIENT_CONTENT.md line 60: - ROLE_3: Writer [confirm]
-      - CLIENT_CONTENT.md line 61: - ROLE_4: Operations Leader [confirm]
-      - CLIENT_CONTENT.md line 63: - **POSITIONING_LINE** (one sentence, max 12 words, what he does and for whom) [2][A]: I h
-      - CLIENT_CONTENT.md line 69: - **CREDIT_BACKGROUND** (education or professional background in a short line) [2]: MM Dig
-      - CLIENT_CONTENT.md line 70: - **CREDIT_EXPERTISE** (3 to 5 areas, separated by commas) [2]: Digital transformation, ch
-      - ...and 20 more
+      - 118 answer(s) still marked [confirm]. Read each to the client, then delete the marker.
+      - CLIENT_CONTENT.md line 52: - **CLIENT_FULL_NAME** (exactly as it should appear on the site) [1]: Olabode Olanusi [con
+      - CLIENT_CONTENT.md line 54: - **CLIENT_FIRST_NAME** [1]: Olabode [confirm]
+      - CLIENT_CONTENT.md line 55: - **CLIENT_LAST_NAME** [1]: Olanusi [confirm]
+      - CLIENT_CONTENT.md line 57: - **CLIENT_TITLE** (for example Founder and Principal Consultant) [1]: Digital Transformat
+      - CLIENT_CONTENT.md line 60: - **COMPANY_URL** (leave blank if Sardeep has no website yet) [1]: https://sardeep.com [co
+      - CLIENT_CONTENT.md line 61: - **COMPANY_ONE_LINER** (what Sardeep does, max 15 words) [1]: Multidisciplinary consultin
+      - CLIENT_CONTENT.md line 63: - **CITY** (where he is based, even though he consults virtually) [1]: Abuja [confirm]
+      - CLIENT_CONTENT.md line 67: - ROLE_1: Founder [confirm]
+      - CLIENT_CONTENT.md line 68: - ROLE_2: Strategist [confirm]
+      - CLIENT_CONTENT.md line 69: - ROLE_3: Consultant [confirm]
+      - CLIENT_CONTENT.md line 70: - ROLE_4: Writer [confirm]
+      - ...and 107 more
 FAIL  Regulated services are confirmed
       - Confirm regulatory registration before publishing investment advisory.
 ------------------------------------------------------------------------

@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2000" viewBox="0 0 1600 2000" role="img" aria-label="Placeholder: HERO PORTRAIT, 4:5 / MIN 1600×2000">
-<defs><pattern id="hatch" width="57" height="57" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="57" stroke="#56635B" stroke-opacity="0.16" stroke-width="1" vector-effect="non-scaling-stroke"/></pattern></defs>
-<rect width="1600" height="2000" fill="#EAE5DA"/>
-<rect width="1600" height="2000" fill="url(#hatch)"/>
-<rect x="32" y="32" width="1536" height="1936" fill="none" stroke="#56635B" stroke-opacity="0.7" stroke-width="1" vector-effect="non-scaling-stroke"/>
-<rect x="206" y="828" width="1188" height="344" fill="#EAE5DA" fill-opacity="0.92"/>
-<text x="800" y="914" text-anchor="middle" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="54" letter-spacing="6.5" fill="#56635B">HERO PORTRAIT</text><text x="800" y="1000" text-anchor="middle" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="42" letter-spacing="6.5" fill="#56635B">4:5 / MIN 1600×2000</text><text x="800" y="1086" text-anchor="middle" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="42" letter-spacing="6.5" fill="#56635B">PLACEHOLDER</text>
-</svg>
