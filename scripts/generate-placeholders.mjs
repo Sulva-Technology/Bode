@@ -16,7 +16,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const load = (file) => import(pathToFileURL(join(root, file)).href);
 
 const PRESETS = {
-  "ink-bone": { raised: "#E6E0D3", muted: "#6F6A62" },
+  "ink-bone": { raised: "#E6E0D3", muted: "#66615A" },
   "midnight-brass": { raised: "#15181D", muted: "#8C8A85" },
   "forest-linen": { raised: "#EAE5DA", muted: "#56635B" },
 };

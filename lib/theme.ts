@@ -5,7 +5,7 @@ export const PRESET_COLORS: Record<
   ThemePreset,
   { bg: string; bgRaised: string; fg: string; muted: string; accent: string; accentFg: string }
 > = {
-  "ink-bone": { bg: "#EFEAE0", bgRaised: "#E6E0D3", fg: "#141312", muted: "#6F6A62", accent: "#5E1A1D", accentFg: "#EFEAE0" },
+  "ink-bone": { bg: "#EFEAE0", bgRaised: "#E6E0D3", fg: "#141312", muted: "#66615A", accent: "#5E1A1D", accentFg: "#EFEAE0" },
   "midnight-brass": { bg: "#0D0F12", bgRaised: "#15181D", fg: "#ECE7DD", muted: "#8C8A85", accent: "#B8925A", accentFg: "#0D0F12" },
   "forest-linen": { bg: "#F4F1EA", bgRaised: "#EAE5DA", fg: "#10241C", muted: "#56635B", accent: "#1F5A43", accentFg: "#F4F1EA" },
 };
