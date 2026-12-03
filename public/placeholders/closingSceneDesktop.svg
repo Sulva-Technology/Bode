@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1029" viewBox="0 0 2400 1029" role="img" aria-label="Placeholder: CLOSING SCENE DESKTOP, 21:9 / MIN 2400×1029">
+<defs><pattern id="hatch" width="37" height="37" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="37" stroke="#56635B" stroke-opacity="0.16" stroke-width="1" vector-effect="non-scaling-stroke"/></pattern></defs>
+<rect width="2400" height="1029" fill="#EAE5DA"/>
+<rect width="2400" height="1029" fill="url(#hatch)"/>
+<rect x="21" y="21" width="2358" height="987" fill="none" stroke="#56635B" stroke-opacity="0.7" stroke-width="1" vector-effect="non-scaling-stroke"/>
+<rect x="815" y="402.5" width="770" height="224" fill="#EAE5DA" fill-opacity="0.92"/>
+<text x="1200" y="459" text-anchor="middle" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="35" letter-spacing="4.2" fill="#56635B">CLOSING SCENE DESKTOP</text><text x="1200" y="515" text-anchor="middle" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="27" letter-spacing="4.2" fill="#56635B">21:9 / MIN 2400×1029</text><text x="1200" y="571" text-anchor="middle" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="27" letter-spacing="4.2" fill="#56635B">PLACEHOLDER</text>
+</svg>

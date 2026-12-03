@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="80" viewBox="0 0 240 80" role="img" aria-label="Placeholder: LOGO 01, SVG LOGO">
+<defs><pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="12" stroke="#56635B" stroke-opacity="0.16" stroke-width="1" vector-effect="non-scaling-stroke"/></pattern></defs>
+<rect width="240" height="80" fill="#EAE5DA"/>
+<rect width="240" height="80" fill="url(#hatch)"/>
+<rect x="4" y="4" width="232" height="72" fill="none" stroke="#56635B" stroke-opacity="0.7" stroke-width="1" vector-effect="non-scaling-stroke"/>
+
+<text x="120" y="32" text-anchor="middle" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.2" fill="#56635B">LOGO 01</text><text x="120" y="48" text-anchor="middle" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" letter-spacing="1.2" fill="#56635B">SVG LOGO</text>
+</svg>

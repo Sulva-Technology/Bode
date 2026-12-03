@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1600" viewBox="0 0 1280 1600" role="img" aria-label="Placeholder: CANDID 01, 4:5 / MIN 1600 long edge">
+<defs><pattern id="hatch" width="46" height="46" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="46" stroke="#56635B" stroke-opacity="0.16" stroke-width="1" vector-effect="non-scaling-stroke"/></pattern></defs>
+<rect width="1280" height="1600" fill="#EAE5DA"/>
+<rect width="1280" height="1600" fill="url(#hatch)"/>
+<rect x="26" y="26" width="1228" height="1548" fill="none" stroke="#56635B" stroke-opacity="0.7" stroke-width="1" vector-effect="non-scaling-stroke"/>
+<rect x="156" y="660" width="968" height="280" fill="#EAE5DA" fill-opacity="0.92"/>
+<text x="640" y="730" text-anchor="middle" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="44" letter-spacing="5.3" fill="#56635B">CANDID 01</text><text x="640" y="800" text-anchor="middle" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="34" letter-spacing="5.3" fill="#56635B">4:5 / MIN 1600 long edge</text><text x="640" y="870" text-anchor="middle" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="34" letter-spacing="5.3" fill="#56635B">PLACEHOLDER</text>
+</svg>
